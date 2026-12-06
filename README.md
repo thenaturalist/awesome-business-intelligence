@@ -195,6 +195,7 @@ ToC split by SaaS and OSS (Open Source Software):
     - [soda](https://www.soda.io)
 
   - **OSS**
+    - [Cloud Data Status MCP](https://github.com/theluckystrike/cloud-data-status-mcp)
     - [DataKitchen](https://datakitchen.io/)
     - [DQO](https://dqo.ai)
     - [Elementary](https://github.com/elementary-data/elementary)
