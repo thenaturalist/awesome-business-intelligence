@@ -352,3 +352,4 @@ ToC split by SaaS and OSS (Open Source Software):
     - [Datafold](https://www.datafold.com)
     - [Great Expectations](https://greatexpectations.io) by Superconductive
     - [Soda](https://www.soda.io)
+- [SpecStream](https://specstream.ai/data) : Live web data engine offering cited web search, clean URL extraction, and 24.57M+ structured CSV datasets across 140+ families via REST API and MCP.
