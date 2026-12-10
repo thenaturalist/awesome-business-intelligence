@@ -352,3 +352,4 @@ ToC split by SaaS and OSS (Open Source Software):
     - [Datafold](https://www.datafold.com)
     - [Great Expectations](https://greatexpectations.io) by Superconductive
     - [Soda](https://www.soda.io)
+    - [CashFlowPick](https://cashflowpick.com/) - B2B accounting, bookkeeping, and cash-flow software comparison guide
