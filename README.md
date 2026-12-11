@@ -336,6 +336,7 @@ ToC split by SaaS and OSS (Open Source Software):
   - **SaaS**
     - [Airtable](https://www.airtable.com/)
     - [Canvas](https://canvasapp.com/)
+    - [DataLumio](https://datalumio.co/)
     - [Equals](https://equals.app/)
     - [rilldata](https://www.rilldata.com/)
 
