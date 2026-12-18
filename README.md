@@ -108,6 +108,7 @@ ToC split by SaaS and OSS (Open Source Software):
     - [blazer](https://github.com/ankane/blazer) by Instacart
     - [Chartbrew](https://chartbrew.com/)
     - [Datart](https://github.com/running-elephant/datart) (CN only language support)
+    - [dbt Charts](https://dbtcharts.com/)
     - [evidence](https://evidence.dev)
     - [Insights](https://github.com/mariusandra/insights)
     - [just-dashboard](https://kantord.github.io/just-dashboard/)
