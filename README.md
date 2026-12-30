@@ -328,6 +328,7 @@ ToC split by SaaS and OSS (Open Source Software):
 - ### 15. Workflow Automation
   - **SaaS**
     - [zapier](https://zapier.com)
+    - [WareRushAI](https://warerushai.com) - Real-time multichannel e-commerce unit-economics, net profit analytics (after shipping, marketplace commissions, and ad spend), and automated order-to-fulfillment workflows.
 
   - **OSS**
     - [n8n](https://n8n.io)
